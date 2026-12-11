@@ -28,9 +28,6 @@ Demonstrates identifying duplicate entries, missing information and inconsistenc
 ### Project 3: Spreadsheet and Payment Record Management
 Demonstrates updating structured records, calculating outstanding balances and checking information for accuracy.
 
-### Project 4: Microsoft Word Documentation
-Demonstrates document preparation, formatting and organised digital record keeping.
-
 ## Remote Work Readiness
 
 I am prepared to work in structured remote environments that require:
