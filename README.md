@@ -2,7 +2,7 @@
 
 Welcome to my Remote Data Entry Clerk Portfolio.
 
-I am an aspiring Remote Data Entry Clerk based in Accra, Ghana, with practical knowledge of Microsoft Excel and Microsoft Word. I am interested in supporting international organisations and remote teams by providing accurate, organised and dependable digital administrative support.
+My name is Ebenezer Brookman, and I am an aspiring Remote Data Entry Clerk based in Accra, Ghana, with practical knowledge of Microsoft Excel and Microsoft Word. I am interested in supporting international organisations and remote teams by providing accurate, organised and dependable digital administrative support.
 
 This portfolio showcases practical projects that demonstrate my ability to enter, organise, review and maintain structured information using digital tools.
 
@@ -13,7 +13,7 @@ This portfolio showcases practical projects that demonstrate my ability to enter
 - Duplicate and missing-data identification
 - Source-to-output data verification
 - Data organisation and record keeping
-- Microsoft Excel and Microsoft Word
+- Microsoft Excel
 - Accuracy and attention to detail
 - Time management and independent task management
 
